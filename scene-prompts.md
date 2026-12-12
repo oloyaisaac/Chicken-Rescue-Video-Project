@@ -11,7 +11,7 @@
 >
 > **Use [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md)** — 5 × 10-second clips, two beats each, with the crack and the tangle both shown on screen. The per-clip files are in `prompts/flow/`.
 >
-> This file is kept for reference: the character lock, negative prompt, and much of the descriptive language still carry over.
+> This file is kept for reference only. The image paths below are historical — those files now live in `archive/images/`, and the prompts are in `prompts/reference/`. The character lock and much of the descriptive language still carry over.
 
 ## How to use this prompt pack
 

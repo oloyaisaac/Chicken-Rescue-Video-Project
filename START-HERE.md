@@ -52,7 +52,8 @@ The user does not want to pay for video-editing software.
 - Wrote a motion prompt for every scene, then rewrote them as 5 two-beat clips with the logic gaps closed.
 - Created `storyboard.html`, `scene-prompts.md`, and this Drive archive.
 - Connected the GitHub repository on 2026-12-12.
-- Generated two new frames specifically to fix continuity: `clip1-lastframe-break-instant.png` and `clip3-firstframe-dive-to-tangle.png` (both in `images/`).
+- Generated two new frames specifically to fix continuity: `clip1-lastframe-break-instant.png` and `clip3-firstframe-dive-to-tangle.png` (in `archive/images/`).
+- Reorganised delivery into one folder per clip under `flow/`: each holds one start-frame image and one prompt. Old scene prompts moved to `prompts/reference/`.
 
 ### Not completed yet
 
@@ -83,10 +84,9 @@ Do not ask the user for music, voiceover, or sound effects.
 
 ## Drive folder map
 
-- `images/` — master character reference, 10 scene PNGs, and 2 new continuity frames.
-  - https://drive.google.com/drive/folders/1N_MyL7ZNpeHaWzAsPC6yY0JBD-kejV6P
-- `prompts/` — one text prompt per original scene.
-  - https://drive.google.com/drive/folders/1eLzV-MO4rzttxJLvS1uvyhTJhZ1pIRH8
+- `flow/clip-1` … `flow/clip-5` — **one folder per clip, each with one image and one prompt.**
+- `flow/clip-6-optional` — epilogue, only if credits remain.
+- `archive/` — superseded scene images and continuity frames (keep, do not generate from).
 - `generated-clips/` — the user places the 5 Flow clips here, as `1.mp4` … `5.mp4`.
   - https://drive.google.com/drive/folders/1_07gjISjpug2wDEOSIbFvlr1pqR7mXx1
 - `final-video/` — finished MP4 and exports.

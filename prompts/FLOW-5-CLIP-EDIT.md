@@ -27,7 +27,7 @@ Flow drifts. Paste this above each prompt if the reference image is not holding:
 
 ## Clip 1 — Calm, then the ice gives way
 
-**First frame:** `images/01-walking-on-ice.png`
+**First frame:** [`flow/clip-1/1-start-frame.png`](../flow/clip-1/1-start-frame.png)
 **Covers:** old scenes 1 + 2
 
 ```
@@ -40,13 +40,13 @@ BEAT B (4-10s) — the ice breaks, and we SEE why. On the hop's landing the thin
 Cracks must be visible BEFORE the break, and the break must happen on screen. End on the mother's face peering into the hole. No blood, no injury, no extra animals, no text, no morphing.
 ```
 
-**Last frame:** `images/clip1-lastframe-break-instant.png` (also usable as Clip 2's first frame for continuity)
+**Last frame:** `archive/images/clip1-lastframe-break-instant.png` (also usable as Clip 2's first frame for continuity)
 
 ---
 
 ## Clip 2 — Down into the water
 
-**First frame:** `images/03-chick-sinks.png`
+**First frame:** [`flow/clip-2/2-start-frame.png`](../flow/clip-2/2-start-frame.png)
 **Covers:** old scenes 3 + 4
 
 ```
@@ -63,7 +63,7 @@ End with the mother almost reaching the chick, not yet touching. No fish, no cor
 
 ## Clip 3 — Reaching the bottom, and the weeds take hold
 
-**First frame:** `images/clip3-firstframe-dive-to-tangle.png`
+**First frame:** [`flow/clip-3/3-start-frame.png`](../flow/clip-3/3-start-frame.png)
 **Covers:** old scenes 4 + 5
 **This is the clip that fixes the tangle logic.**
 
@@ -81,7 +81,7 @@ The tangle must occur on camera through the coils closing, not appear from nowhe
 
 ## Clip 4 — Freed, one last push
 
-**First frame:** `images/06-mother-frees-chick.png`
+**First frame:** [`flow/clip-4/4-start-frame.png`](../flow/clip-4/4-start-frame.png)
 **Covers:** old scenes 6 + 7
 
 ```
@@ -98,7 +98,7 @@ She is exhausted, not injured. No graphic imagery. No extra animals, no text, no
 
 ## Clip 5 — Stillness, and she wakes
 
-**First frame:** `images/08-mother-motionless.png`
+**First frame:** [`flow/clip-5/5-start-frame.png`](../flow/clip-5/5-start-frame.png)
 **Covers:** old scenes 8 + 9
 
 ```
@@ -115,7 +115,7 @@ Her revival must be visible: twitch, then eye opening, then strength returning. 
 
 ## Clip 6 — Together again *(only if you free up credits)*
 
-**First frame:** `images/10-family-walks-on.png`
+**First frame:** [`flow/clip-6-optional/6-start-frame.png`](../flow/clip-6-optional/6-start-frame.png)
 **Covers:** old scene 10. **Skip this if you only have 50 credits** — it is an epilogue, not a required beat.
 
 ```

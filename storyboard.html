@@ -3,172 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Hen and the Frozen Lake — Image & Prompt Pack</title>
+<title>Chicken Rescue — 5 clip folders</title>
 <style>
-:root { color-scheme: light; --ink:#17283b; --muted:#5b6b7c; --blue:#176b87; --gold:#d58b2c; --paper:#f4f7fa; }
-* { box-sizing:border-box; }
-body { margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:var(--paper); line-height:1.55; }
-header { padding:56px 24px 48px; color:white; background:linear-gradient(135deg,#102c46,#176b87); }
-.header-inner,main { width:min(1120px,100%); margin:auto; }
-h1 { margin:0 0 12px; font-size:clamp(2rem,5vw,3.6rem); line-height:1.08; letter-spacing:-.035em; }
-.subtitle { max-width:760px; margin:0; color:#d9edf4; font-size:1.08rem; }
-.chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
-.chip { padding:7px 12px; border:1px solid #ffffff44; border-radius:999px; background:#ffffff12; font-size:.9rem; }
-main { padding:32px 20px 64px; }
-.panel,.scene { background:white; border:1px solid #dfe7ed; border-radius:20px; box-shadow:0 8px 28px #17324d0a; }
-.panel { padding:26px; margin-bottom:28px; }
-h2 { margin:0; line-height:1.2; }
-h3 { margin-top:0; }
-.reference { display:grid; grid-template-columns:180px 1fr; gap:26px; align-items:center; }
-.reference img { width:180px; border-radius:14px; display:block; }
-ul { padding-left:22px; }
-.scene { padding:22px; margin:26px 0; }
-.scene-heading { display:flex; align-items:center; gap:14px; margin-bottom:18px; }
-.scene-number { display:grid; place-items:center; flex:0 0 44px; height:44px; border-radius:50%; background:var(--blue); color:white; font-weight:750; }
-.image-link { display:block; width:min(100%,520px); margin:auto; }
-.scene img { display:block; width:100%; height:auto; border-radius:14px; background:#dce8ee; }
-.actions { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0; }
-.button { appearance:none; border:1px solid #bfd0db; border-radius:10px; padding:10px 14px; background:white; color:var(--ink); font:inherit; font-weight:650; text-decoration:none; cursor:pointer; }
-.button.primary { background:var(--blue); border-color:var(--blue); color:white; }
-.button:hover { filter:brightness(.96); }
-pre { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; padding:18px; border-radius:12px; background:#f1f5f8; color:#263b4d; font:500 .94rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; }
-.negative { font-size:.88rem; }
-footer { color:var(--muted); text-align:center; padding-top:20px; }
-@media(max-width:650px) { .reference { grid-template-columns:1fr; } .reference img { width:160px; } header { padding:40px 20px; } main { padding:22px 12px 44px; } .scene { padding:16px; } }
+  :root { --ink:#1a2230; --mute:#5d6b7d; --line:#dfe6ee; --accent:#b4532a; --bg:#fbfcfd; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         color:var(--ink); background:var(--bg); }
+  header { padding:48px 24px 32px; max-width:1100px; margin:0 auto; }
+  h1 { font-size:32px; margin:0 0 8px; letter-spacing:-.02em; }
+  .lede { color:var(--mute); max-width:70ch; margin:0; }
+  .badge { display:inline-block; background:#fff3e0; color:#8a4b12; border:1px solid #f0d9b5;
+            padding:3px 10px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:14px; }
+  main { max-width:1100px; margin:0 auto; padding:0 24px 64px; }
+  .scene { display:grid; grid-template-columns:260px 1fr; gap:28px; padding:32px 0; border-top:1px solid var(--line); }
+  .scene.opt { opacity:.85; }
+  .scene img { width:100%; border-radius:10px; display:block; box-shadow:0 2px 12px rgba(20,30,45,.10); }
+  h2 { font-size:21px; margin:0 0 10px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .num { background:var(--ink); color:#fff; width:30px; height:30px; border-radius:8px;
+          display:inline-flex; align-items:center; justify-content:center; font-size:15px; flex:0 0 auto; }
+  .tag { background:#eef2f7; color:var(--mute); border:1px solid var(--line); font-size:11px;
+          font-weight:700; letter-spacing:.06em; padding:2px 7px; border-radius:5px; }
+  .desc { margin:0 0 6px; }
+  .note { margin:0 0 16px; color:var(--accent); font-size:14px; font-weight:600; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px; }
+  .button { display:inline-block; padding:8px 14px; border-radius:8px; border:1px solid var(--line);
+             background:#fff; color:var(--ink); text-decoration:none; font-size:14px; font-weight:600; }
+  .button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .button:hover { border-color:var(--mute); }
+  pre { background:#0f1721; color:#dbe6f2; padding:16px; border-radius:10px; overflow-x:auto;
+         font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace; white-space:pre-wrap; margin:0 0 10px; }
+  .copy { padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:#fff;
+           font-size:14px; font-weight:600; cursor:pointer; }
+  .copy:hover { border-color:var(--mute); }
+  .refs { display:grid; grid-template-columns:1fr 1fr; gap:24px; padding:32px 0; border-top:1px solid var(--line); }
+  .refs pre { font-size:12px; }
+  footer { max-width:1100px; margin:0 auto; padding:24px; color:var(--mute); font-size:14px;
+            border-top:1px solid var(--line); }
+  @media (max-width:720px) { .scene { grid-template-columns:1fr; } .refs { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
-<header><div class="header-inner">
-  <h1>The Hen and the Frozen Lake</h1>
-  <p class="subtitle">Ten cinematic 3D scene images with generator-neutral motion prompts. Use each image as the first frame, generate the clips in order, then place them in one Google Drive folder for the final edit.</p>
-  <div class="chips"><span class="chip">Vertical 9:16</span><span class="chip">6–8 seconds per scene</span><span class="chip">24 or 30 fps</span><span class="chip">Mother + exactly 3 chicks</span></div>
-</div></header>
+<header>
+  <div class="badge">5 clips × 10 seconds · 50 credits · no retries</div>
+  <h1>Chicken Rescue — worked folders</h1>
+  <p class="lede">Each block below is one folder in <code>flow/</code>: one start-frame image and one prompt.
+     Feed the image to Flow as the start frame, paste the prompt, generate one 10-second clip, name it
+     <code>N.mp4</code>, and put it in Drive <code>generated-clips/</code>.</p>
+</header>
 <main>
-<section class="panel reference">
-  <a href="images/00-character-reference.png" download><img src="images/00-character-reference.png" alt="Master character reference"></a>
-  <div><h2>Master character reference</h2><p>Upload this alongside each scene image if your generator has a separate character-reference field. Use the same seed or consistency setting when available.</p><ul><li><strong>Mother:</strong> golden-buff feathers, red comb, cream throat, chestnut tail, white markings beneath her eyes.</li><li><strong>Hero chick:</strong> yellow down, three chestnut crown feathers, one patch around its left eye.</li><li><strong>Siblings:</strong> one pale cream chick and one light-gray chick.</li></ul><a class="button primary" href="images/00-character-reference.png" download>Download character reference</a></div>
-</section>
-<section class="panel">
-  <h2>Global negative prompt</h2>
-  <p>Use this if your generator provides a negative-prompt field.</p>
-  <pre class="negative">extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution</pre>
-  <p><a href="scene-prompts.md" download>Download the complete Markdown prompt pack</a></p>
-</section>
 
-<section class="scene" id="scene-01">
-  <div class="scene-heading"><span class="scene-number">01</span><h2>Walking on the ice</h2></div>
-  <a class="image-link" href="images/01-walking-on-ice.png" download><img src="images/01-walking-on-ice.png" alt="Scene 01: Walking on the ice" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/01-walking-on-ice.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/01-walking-on-ice.txt" download>Download prompt</a>
+<section class="scene" id="clip-1">
+  <a class="image-link" href="flow/clip-1/1-start-frame.png" download><img src="flow/clip-1/1-start-frame.png" alt="Clip 1 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">1</span> Calm, then the ice gives way</h2>
+    <p class="desc">Mother leads three chicks across the ice. The yellow chick hops — the ice flexes, hairline cracks race out, then it collapses under its feet.</p>
+    <p class="note">Cracks must be visible BEFORE the break.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-1/1-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-1/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-1/" >Open folder</a>
+    </div>
+    <pre id="p1">Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16, realistic weight and physics.
+
+The golden-buff mother hen leads exactly three chicks across the frozen lake: the sunny-yellow hero chick with three chestnut crown feathers and one patch around its left eye, the pale cream chick, the light-gray chick. Their feet lift and plant with real weight on the snow-dusted ice. A light breeze moves their down. The camera tracks smoothly sideways at chick eye level. The yellow chick gives one small playful hop.
+
+On the hop&#x27;s landing the thin ice under the yellow chick flexes, then hairline white cracks race outward from under its feet with a sharp creak. The chicks freeze. A second creak, then the ice collapses under the yellow chick&#x27;s feet and it drops feet-first through a small jagged hole with a splash, ice shards flying. The mother lunges forward and stops hard at the edge, wings half-raised, looking down. The cream and gray chicks scramble backwards and huddle. The camera pushes in and tilts down to the dark water in the hole.
+
+Cracks must be visible BEFORE the break, and the break must happen on screen. End on the mother&#x27;s face peering into the hole. No blood, no injury, no extra animals, no text, no morphing.</pre>
+    <button class="copy" data-target="p1">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 6-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the exact golden-buff mother hen and exactly three chicks from the image: the yellow hero chick with three chestnut crown feathers and one patch around its left eye, the pale cream chick, and the light-gray chick. The mother leads them calmly across the frozen lake. The yellow chick gives a small playful hop and stays close to her while the cream and gray chicks follow. Their tiny feet move naturally over the snow-dusted ice, feathers stir in the light breeze, and their reflections shift beneath them. The camera tracks smoothly sideways at chick eye level. Peaceful pale sunrise, distant snowy pines, gentle mist. End with the family still walking; the ice must not crack yet. No new characters, no text, no morphing.</pre>
 </section>
-<section class="scene" id="scene-02">
-  <div class="scene-heading"><span class="scene-number">02</span><h2>The ice breaks</h2></div>
-  <a class="image-link" href="images/02-ice-breaks.png" download><img src="images/02-ice-breaks.png" alt="Scene 02: The ice breaks" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/02-ice-breaks.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/02-ice-breaks.txt" download>Download prompt</a>
+<section class="scene" id="clip-2">
+  <a class="image-link" href="flow/clip-2/2-start-frame.png" download><img src="flow/clip-2/2-start-frame.png" alt="Clip 2 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">2</span> Down into the water</h2>
+    <p class="desc">The chick tumbles down through the hole. The mother bursts through above and dives after it, closing the distance.</p>
+    <p class="note">Ends just before she reaches it.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-2/2-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-2/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-2/" >Open folder</a>
+    </div>
+    <pre id="p2">Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+
+The sunny-yellow hero chick, exactly three chestnut crown feathers and one patch around its left eye, tumbles downward through the glowing ice hole, tiny wings paddling weakly, a rising trail of bubbles above it, eyes turned up toward the bright opening. Shafts of morning light slant through the ice. The camera sinks with the chick.
+
+The mother&#x27;s silhouette bursts through the opening at the top of frame, bubbles blasting outward. The golden-buff hen dives strongly downward, wings stroking, golden feathers streaming back, eyes locked on her chick below. She cuts past the camera. The chick looks up with frightened hope. The camera keeps both birds in frame as the mother closes the distance.
+
+End with the mother almost reaching the chick, not yet touching. No fish, no coral, no blood, no extra animals, no text, no morphing.</pre>
+    <button class="copy" data-target="p2">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 6-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The sunny-yellow hero chick slips feet-first through the jagged hole and disappears beneath the surface with a small splash. The golden-buff mother lunges forward, stops at the edge, and looks down urgently. The pale cream and light-gray siblings shuffle backward to safety and huddle together. Small ice chips bounce and only a few cracks spread farther across the lake. The camera pushes toward the broken hole and tilts downward, ending with the mother peering into the dark water. Keep the action dramatic but family-friendly. No blood, no injury, no extra animals, no text, and no change to the chick&#x27;s single eye patch.</pre>
 </section>
-<section class="scene" id="scene-03">
-  <div class="scene-heading"><span class="scene-number">03</span><h2>The chick sinks</h2></div>
-  <a class="image-link" href="images/03-chick-sinks.png" download><img src="images/03-chick-sinks.png" alt="Scene 03: The chick sinks" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/03-chick-sinks.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/03-chick-sinks.txt" download>Download prompt</a>
+<section class="scene" id="clip-3">
+  <a class="image-link" href="flow/clip-3/3-start-frame.png" download><img src="flow/clip-3/3-start-frame.png" alt="Clip 3 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">3</span> The weeds take hold</h2>
+    <p class="desc">She almost gets there — then the chick's feet drift into the weed bed and the strands curl around its legs on camera. She pulls; they hold.</p>
+    <p class="note">The tangle happens ON SCREEN.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-3/3-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-3/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-3/" >Open folder</a>
+    </div>
+    <pre id="p3">Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+
+The golden-buff mother hen drives down through the water toward the yellow hero chick, wings sweeping, bubbles and loose feathers trailing above her. The chick reaches up toward her. They almost touch.
+
+The chick&#x27;s downward drift carries its feet into the long green freshwater weeds at the lake floor. The strands do not snap or tear; they curl slowly around its ankles and lower legs and draw snug, one coil after another, like soft rope. The chick tugs, panics, paddles — the weeds hold. The mother recoils, beats her wings to stop her dive, hovers just above, then seizes one weed strand in her beak and pulls hard, twice. The strand stretches but does not give.
+
+The tangle must occur on camera through the coils closing, not appear from nowhere. End with the chick still held and the mother still pulling. No blood, no wounds, no graphic distress, no fish, no coral, no text, no morphing.</pre>
+    <button class="copy" data-target="p3">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 6-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the same sunny-yellow chick with exactly three chestnut crown feathers and one chestnut patch around its left eye. The chick sinks slowly into the clear turquoise water, tiny wings paddling weakly and a delicate trail of bubbles rising toward the ice opening. Its frightened eyes look upward toward the mother&#x27;s silhouette. Long freshwater weeds far below sway gently in the current. The camera descends smoothly with the chick while shafts of morning light shimmer through the ice. End as the chick drifts closer to the weeds. The mother has not entered the water yet. Only the yellow chick is underwater. No fish, no coral, no injury, no text, no morphing.</pre>
 </section>
-<section class="scene" id="scene-04">
-  <div class="scene-heading"><span class="scene-number">04</span><h2>The mother dives</h2></div>
-  <a class="image-link" href="images/04-mother-dives.png" download><img src="images/04-mother-dives.png" alt="Scene 04: The mother dives" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/04-mother-dives.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/04-mother-dives.txt" download>Download prompt</a>
+<section class="scene" id="clip-4">
+  <a class="image-link" href="flow/clip-4/4-start-frame.png" download><img src="flow/clip-4/4-start-frame.png" alt="Clip 4 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">4</span> Freed, one last push</h2>
+    <p class="desc">She tears the last strand away. The chick is freed, she drives it upward, her strength fails, and she drifts limp toward the surface.</p>
+    <p class="note">Exhausted, not injured.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-4/4-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-4/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-4/" >Open folder</a>
+    </div>
+    <pre id="p4">Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+
+The mother, golden-buff with white teardrop cheek markings, clamps the last green strand in her beak and pulls it away. The weed uncoils from the chick&#x27;s legs and curls harmlessly off into the current. The chick kicks its freed legs and rises slightly. Make the release visible: the coil opening, the legs coming loose.
+
+The mother slides beneath her chick, cups it with her head and wings, and drives upward. The chick rockets toward the bright ice opening through a burst of bubbles, looking back down with gratitude and fear. The mother&#x27;s wings falter, her eyelids droop, her body slows — and then only buoyancy carries her upward, drifting limp toward the surface. The camera follows the chick up, then returns and holds on the exhausted mother, eyes closed, rising slowly.
+
+She is exhausted, not injured. No graphic imagery. No extra animals, no text, no morphing.</pre>
+    <button class="copy" data-target="p4">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 5–6-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the exact golden-buff mother hen and yellow hero chick from the image. The mother dives strongly downward through the glowing ice opening, wings stroking through the water and golden feathers streaming behind her. Bubbles rush upward. The yellow chick below looks up with frightened hope as its mother approaches. The camera follows the mother in a smooth underwater pursuit, keeping both birds visible. Freshwater weeds sway near the lake bed. End just as the mother reaches the chick, before removing any weeds. No fish, no coral, no extra animals, no injuries, no text, and no change to either character&#x27;s markings.</pre>
 </section>
-<section class="scene" id="scene-05">
-  <div class="scene-heading"><span class="scene-number">05</span><h2>Tangled in the weeds</h2></div>
-  <a class="image-link" href="images/05-tangled-in-weeds.png" download><img src="images/05-tangled-in-weeds.png" alt="Scene 05: Tangled in the weeds" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/05-tangled-in-weeds.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/05-tangled-in-weeds.txt" download>Download prompt</a>
+<section class="scene" id="clip-5">
+  <a class="image-link" href="flow/clip-5/5-start-frame.png" download><img src="flow/clip-5/5-start-frame.png" alt="Clip 5 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">5</span> Stillness, and she wakes</h2>
+    <p class="desc">Motionless at the surface. The chicks gather. The yellow chick nudges her beak — her eye opens, and she gathers them under her wings.</p>
+    <p class="note">The quietest moment in the film, then hope.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-5/5-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-5/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-5/" >Open folder</a>
+    </div>
+    <pre id="p5">Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16.
+
+The golden-buff mother floats motionless on her side in the small ice opening, eyes closed, feathers wet and flattened, no visible injury. The yellow hero chick, the pale cream chick, and the light-gray chick gather fearfully at the edge. The yellow chick steps forward, peeps, and gently nudges its mother&#x27;s beak. Small ripples. Cold mist drifts over the ice. The camera pushes slowly toward her face.
+
+Her eyelid twitches, then her amber eye opens. Her head lifts. The yellow chick presses its beak to hers. The mother blinks, paddles weakly to the edge, and hauls herself onto the ice with visible effort, then lowers herself and tucks all three chicks under her wings.
+
+Her revival must be visible: twitch, then eye opening, then strength returning. No extra chicks, no graphic death, no blood, no text, no morphing.</pre>
+    <button class="copy" data-target="p5">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 7-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the same mother and yellow hero chick. The chick is suspended with long green freshwater weeds wrapped gently around its legs. It makes a small frightened struggle while bubbles rise. The mother grips one weed strand in her beak and pulls with several firm, determined tugs. The strand stretches and begins to loosen, and the chick&#x27;s expression changes from fear toward trust. The camera makes a slow, subtle push-in; suspended particles and feathers drift naturally. End with the chick still held by the final strand. No blood, no wounds, no graphic distress, no fish, no coral, no extra animals, no text.</pre>
 </section>
-<section class="scene" id="scene-06">
-  <div class="scene-heading"><span class="scene-number">06</span><h2>The mother frees her chick</h2></div>
-  <a class="image-link" href="images/06-mother-frees-chick.png" download><img src="images/06-mother-frees-chick.png" alt="Scene 06: The mother frees her chick" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/06-mother-frees-chick.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/06-mother-frees-chick.txt" download>Download prompt</a>
+<section class="scene opt" id="clip-6">
+  <a class="image-link" href="flow/clip-6-optional/6-start-frame.png" download><img src="flow/clip-6-optional/6-start-frame.png" alt="Clip 6 start frame" loading="lazy"></a>
+  <div class="scene-body">
+    <h2><span class="num">6</span> Together again <span class="tag">OPTIONAL</span></h2>
+    <p class="desc">The family walks from the broken ice toward the snowy shore in golden light.</p>
+    <p class="note">OPTIONAL — costs 10 more credits. Story is complete without it.</p>
+    <div class="actions">
+      <a class="button primary" href="flow/clip-6-optional/6-start-frame.png" download>Download start frame</a>
+      <a class="button" href="flow/clip-6-optional/PROMPT.txt" download>Download prompt</a>
+      <a class="button" href="flow/clip-6-optional/" >Open folder</a>
+    </div>
+    <pre id="p6">Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16.
+
+The golden-buff mother hen, slightly damp, leads exactly three chicks — yellow with three chestnut crown feathers and one left-eye patch, pale cream, light gray — away from the broken ice toward the snowy shoreline. The yellow chick walks proudly beside her, the other two close behind. Gentle golden sunrise through the trees, snow sparkles, footprints trail behind them on the ice. The camera tracks from behind and rises slightly for a hopeful final view.
+
+No new animals, no text, no morphing.</pre>
+    <button class="copy" data-target="p6">Copy prompt</button>
   </div>
-  <pre>Use the supplied image as the first frame. Create a 6-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the same golden-buff mother and sunny-yellow chick. The chick must have plain yellow down around its right eye and one brown patch around its left eye only. The mother pulls the final green weed strand away with her beak, and the loose strand curls harmlessly into the current. The chick kicks its now-free legs and rises slightly with relief. The mother moves beneath her chick, supporting it with her head and wings. The camera tilts gently toward the bright ice opening above as she prepares to lift it. End with the mother beginning her upward push. No weeds wrapped around the mother, no extra animals, no text, no morphing.</pre>
 </section>
-<section class="scene" id="scene-07">
-  <div class="scene-heading"><span class="scene-number">07</span><h2>One final push</h2></div>
-  <a class="image-link" href="images/07-final-push.png" download><img src="images/07-final-push.png" alt="Scene 07: One final push" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/07-final-push.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/07-final-push.txt" download>Download prompt</a>
-  </div>
-  <pre>Use the supplied image as the first frame. Create a 7-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the same mother and yellow hero chick, including the chick&#x27;s single brown patch around its left eye. The mother gives one final strong push with her wings and head. The chick ascends toward the bright ice opening through a stream of bubbles, looking down with gratitude and concern. The mother&#x27;s wings lose strength and her eyelids lower with exhaustion. After the push, her body rises only slowly with natural buoyancy as she drifts toward the surface opening. The camera follows the chick briefly, then holds on the exhausted mother. End with her nearly at the surface, still and with eyes closed, setting up the next scene. Non-graphic, no injuries, no fish, no coral, no text.</pre>
+<section class="refs">
+  <div><h2 style="font-size:17px">Character lock — paste once per session</h2><pre>Mother: golden-buff hen, deep-red comb and wattles, cream throat, dark chestnut tail, amber eyes, small white teardrop feather markings beneath her eyes. Hero chick: sunny-yellow down, exactly three chestnut-brown crown feathers, one round chestnut-brown patch around its left eye only. Siblings: exactly one pale cream chick, one soft light-gray chick. Always exactly three chicks in total. No clothing, no accessories.</pre></div>
+  <div><h2 style="font-size:17px">Negative prompt</h2><pre>extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution, time-lapse, fast-forward</pre></div>
 </section>
-<section class="scene" id="scene-08">
-  <div class="scene-heading"><span class="scene-number">08</span><h2>A frightening stillness</h2></div>
-  <a class="image-link" href="images/08-mother-motionless.png" download><img src="images/08-mother-motionless.png" alt="Scene 08: A frightening stillness" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/08-mother-motionless.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/08-mother-motionless.txt" download>Download prompt</a>
-  </div>
-  <pre>Use the supplied image as the first frame. Create a 6-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The golden-buff mother floats motionless on her side at the surface inside the small ice opening, eyes closed and feathers wet, with no visible injury. The yellow hero chick, pale cream chick, and light-gray chick gather fearfully at the edge. The yellow chick steps closer, peeps, and gently nudges its mother&#x27;s beak; the siblings huddle together. Small ripples move around the mother and cold mist drifts over the ice. The camera slowly pushes toward her face. At the very end, show only a faint eyelid twitch to foreshadow her recovery. No graphic death, no blood, no extra animals, no text.</pre>
-</section>
-<section class="scene" id="scene-09">
-  <div class="scene-heading"><span class="scene-number">09</span><h2>She wakes</h2></div>
-  <a class="image-link" href="images/09-mother-revives.png" download><img src="images/09-mother-revives.png" alt="Scene 09: She wakes" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/09-mother-revives.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/09-mother-revives.txt" download>Download prompt</a>
-  </div>
-  <pre>Use the supplied image as the first frame. Create a 7–8-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The mother weakly opens her amber eyes and lifts her head while floating beside the ice opening. The yellow hero chick touches its beak to hers with relief; the cream and gray chicks react joyfully. The mother blinks, regains strength, and paddles slowly to the edge. She climbs onto the ice with effort and lowers herself safely as all three chicks huddle beneath her wings. Warm sunlight breaks through the clouds and spreads across the cold blue scene. The camera follows her gentle movement in one smooth shot. End with all four birds together, alive and safe. No extra chicks, no text, no morphing.</pre>
-</section>
-<section class="scene" id="scene-10">
-  <div class="scene-heading"><span class="scene-number">10</span><h2>Together again</h2></div>
-  <a class="image-link" href="images/10-family-walks-on.png" download><img src="images/10-family-walks-on.png" alt="Scene 10: Together again" loading="lazy"></a>
-  <div class="actions">
-    <a class="button primary" href="images/10-family-walks-on.png" download>Download PNG</a>
-    <button class="button copy" type="button">Copy video prompt</button>
-    <a class="button" href="prompts/10-family-walks-on.txt" download>Download prompt</a>
-  </div>
-  <pre>Use the supplied image as the first frame. Create a 7-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the exact golden-buff mother hen and exactly three chicks: yellow with three chestnut crown feathers and one left-eye patch, pale cream, and light gray. Now recovered, the mother leads her chicks away from the broken ice and toward the snowy shoreline. The yellow hero chick walks proudly beside her, while the cream and gray chicks follow close behind. Their feathers are slightly damp but clean and their movement becomes stronger with every step. Gentle golden sunrise light breaks through the trees, snow sparkles, and soft footprints mark the ice behind them. The camera tracks smoothly from behind and slightly to one side, then rises a little for a hopeful final view. End with the family continuing safely together. No new animals, no text, no morphing.</pre>
-</section>
-<section class="panel">
-  <h2>After generating the clips</h2>
-  <ol><li>Name them <strong>01.mp4</strong> through <strong>10.mp4</strong>.</li><li>Put them in one Google Drive folder and share the folder link.</li><li>Include any narration, music, or sound effects you want added.</li><li>The clips can then be trimmed, ordered, normalized, and exported as one vertical MP4 using the installed free editing tools.</li></ol>
-</section>
-<footer>Created as a consistent image-to-video storyboard and prompt pack.</footer>
 </main>
+<footer>Generate <strong>clip-1 first</strong> and inspect it before spending the other 40 credits. The agent builds all audio — you supply clips only.</footer>
 <script>
-document.querySelectorAll('.copy').forEach((button) => {
-  button.addEventListener('click', async () => {
-    const text = button.closest('.scene').querySelector('pre').textContent;
-    try { await navigator.clipboard.writeText(text); button.textContent = 'Copied!'; }
-    catch { const range = document.createRange(); range.selectNodeContents(button.closest('.scene').querySelector('pre')); const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range); button.textContent = 'Prompt selected'; }
-    setTimeout(() => { button.textContent = 'Copy video prompt'; }, 1800);
+document.querySelectorAll('.copy').forEach(b => {
+  b.addEventListener('click', async () => {
+    const el = document.getElementById(b.dataset.target);
+    const text = el.textContent;
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied!'; }
+    catch { const r = document.createRange(); r.selectNodeContents(el);
+             const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+             b.textContent = 'Prompt selected'; }
+    setTimeout(() => b.textContent = 'Copy prompt', 1800);
   });
 });
 </script>
-</body></html>
+</body>
+</html>

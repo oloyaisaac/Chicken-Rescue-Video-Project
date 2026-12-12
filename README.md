@@ -26,19 +26,22 @@ An emotional, family-friendly animated short about a mother hen who rescues her 
 | **Image-to-video clips generated** | ❌ **Not started** |
 | **Final video assembled** | ❌ **Not started** |
 
-**Next action:** generate **5 clips × 10 seconds** in Google Flow using [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md), then upload them to Drive `generated-clips/`. No clips or final video exist yet.
+**Next action:** work through [`flow/`](flow/) one folder at a time. Each folder has one image and one prompt. Upload the results to Drive `generated-clips/` as `1.mp4` … `5.mp4`. No clips or final video exist yet.
 
 ### Generation budget and clip plan
 
 The generator is **Google Flow**: 10-second clips at **10 credits each**, with **50 credits**. That is **exactly 5 clips with zero retries**, so the original 10-scene plan was consolidated into 5 clips carrying two story beats each.
 
-| Clip | Beats | First frame |
-| --- | --- | --- |
-| 1 | Calm walk → ice cracks **on screen** → chick falls through | `images/01-walking-on-ice.png` |
-| 2 | Chick sinks → mother dives after it | `images/03-chick-sinks.png` |
-| 3 | Mother almost reaches it → **weeds coil around the legs on screen** | `images/clip3-firstframe-dive-to-tangle.png` |
-| 4 | Mother frees the chick → final push, she is spent | `images/06-mother-frees-chick.png` |
-| 5 | Stillness at the surface → she wakes | `images/08-mother-motionless.png` |
+| Folder | Beats |
+| --- | --- |
+| [`flow/clip-1/`](flow/clip-1/) | Calm walk → ice cracks **on screen** → chick falls through |
+| [`flow/clip-2/`](flow/clip-2/) | Chick sinks → mother dives after it |
+| [`flow/clip-3/`](flow/clip-3/) | Mother almost reaches it → **weeds coil around the legs on screen** |
+| [`flow/clip-4/`](flow/clip-4/) | Mother frees the chick → final push, she is spent |
+| [`flow/clip-5/`](flow/clip-5/) | Stillness at the surface → she wakes |
+| [`flow/clip-6-optional/`](flow/clip-6-optional/) | Epilogue — only if credits remain |
+
+**Each folder holds exactly two files:** `N-start-frame.png` and `PROMPT.txt`. Feed the image to Flow as the start frame, paste the prompt, generate one clip.
 
 Two logic gaps were fixed in the process: the old cut broke the ice and tangled the legs **between** scenes, so the audience never saw either cause. Both now happen inside a clip. Details in [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md).
 
@@ -52,8 +55,11 @@ scene-prompts.md        complete prompt pack (all 10 scenes + negative prompt)
 storyboard.html         visual storyboard with copyable prompts
 requirements.txt        pinned MoviePy / faster-whisper versions
 setup_video_tools.sh    recreates the free editing environment
-images/                 00-character-reference.png + 01..10 scene PNGs (1080×1920)
-prompts/                one prompt .txt per scene, including the negative prompt
+flow/                   ONE FOLDER PER CLIP: N-start-frame.png + PROMPT.txt
+  clip-1 … clip-5       the five clips that use the 50 credits
+  clip-6-optional       epilogue, only if credits remain
+prompts/                FLOW-5-CLIP-EDIT.md (master script) + reference/ (old 10-scene prompts)
+archive/                superseded scene images and continuity frames
 editing/                free editing stack notes; assembly script added later
 generated-clips/        place 01.mp4 .. 10.mp4 here (git-ignored)
 final-video/            finished MP4 and exports (git-ignored)
@@ -82,7 +88,7 @@ Keep these consistent in every image and clip.
 - **Siblings:** exactly one pale cream chick and one soft light-gray chick.
 - **Always exactly three chicks in total.** No clothing, no accessories.
 
-Use [`images/00-character-reference.png`](images/00-character-reference.png) as an extra reference wherever the generator supports one, and regenerate any clip that breaks these rules.
+Use [`archive/images/00-character-reference.png`](archive/images/00-character-reference.png) as an extra reference in Flow, and regenerate any clip that breaks these rules.
 
 ## Generation settings
 
