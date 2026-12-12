@@ -1,0 +1,10 @@
+Scene 02 — The ice breaks
+Image: images/02-ice-breaks.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 6-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The sunny-yellow hero chick slips feet-first through the jagged hole and disappears beneath the surface with a small splash. The golden-buff mother lunges forward, stops at the edge, and looks down urgently. The pale cream and light-gray siblings shuffle backward to safety and huddle together. Small ice chips bounce and only a few cracks spread farther across the lake. The camera pushes toward the broken hole and tilts downward, ending with the mother peering into the dark water. Keep the action dramatic but family-friendly. No blood, no injury, no extra animals, no text, and no change to the chick's single eye patch.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution

@@ -1,0 +1,10 @@
+Scene 07 — One final push
+Image: images/07-final-push.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 7-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the same mother and yellow hero chick, including the chick's single brown patch around its left eye. The mother gives one final strong push with her wings and head. The chick ascends toward the bright ice opening through a stream of bubbles, looking down with gratitude and concern. The mother's wings lose strength and her eyelids lower with exhaustion. After the push, her body rises only slowly with natural buoyancy as she drifts toward the surface opening. The camera follows the chick briefly, then holds on the exhausted mother. End with her nearly at the surface, still and with eyes closed, setting up the next scene. Non-graphic, no injuries, no fish, no coral, no text.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution
