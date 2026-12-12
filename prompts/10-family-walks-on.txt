@@ -1,0 +1,10 @@
+Scene 10 — Together again
+Image: images/10-family-walks-on.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 7-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the exact golden-buff mother hen and exactly three chicks: yellow with three chestnut crown feathers and one left-eye patch, pale cream, and light gray. Now recovered, the mother leads her chicks away from the broken ice and toward the snowy shoreline. The yellow hero chick walks proudly beside her, while the cream and gray chicks follow close behind. Their feathers are slightly damp but clean and their movement becomes stronger with every step. Gentle golden sunrise light breaks through the trees, snow sparkles, and soft footprints mark the ice behind them. The camera tracks smoothly from behind and slightly to one side, then rises a little for a hopeful final view. End with the family continuing safely together. No new animals, no text, no morphing.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution

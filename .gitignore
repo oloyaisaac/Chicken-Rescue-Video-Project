@@ -1,0 +1,18 @@
+# Local editing environments
+video-editing-venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large generated media stays in Google Drive by default
+generated-clips/*.mp4
+generated-clips/*.mov
+final-video/*.mp4
+final-video/*.mov
+
+# Temporary renders and operating-system files
+*.tmp
+*.part
+.DS_Store
+Thumbs.db

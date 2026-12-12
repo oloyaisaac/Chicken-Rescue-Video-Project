@@ -1,0 +1,10 @@
+Scene 08 — A frightening stillness
+Image: images/08-mother-motionless.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 6-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The golden-buff mother floats motionless on her side at the surface inside the small ice opening, eyes closed and feathers wet, with no visible injury. The yellow hero chick, pale cream chick, and light-gray chick gather fearfully at the edge. The yellow chick steps closer, peeps, and gently nudges its mother's beak; the siblings huddle together. Small ripples move around the mother and cold mist drifts over the ice. The camera slowly pushes toward her face. At the very end, show only a faint eyelid twitch to foreshadow her recovery. No graphic death, no blood, no extra animals, no text.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution

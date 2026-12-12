@@ -1,0 +1,10 @@
+Scene 09 — She wakes
+Image: images/09-mother-revives.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 7–8-second single continuous cinematic 3D animated shot, vertical 9:16. Preserve the same mother and exactly three chicks. The mother weakly opens her amber eyes and lifts her head while floating beside the ice opening. The yellow hero chick touches its beak to hers with relief; the cream and gray chicks react joyfully. The mother blinks, regains strength, and paddles slowly to the edge. She climbs onto the ice with effort and lowers herself safely as all three chicks huddle beneath her wings. Warm sunlight breaks through the clouds and spreads across the cold blue scene. The camera follows her gentle movement in one smooth shot. End with all four birds together, alive and safe. No extra chicks, no text, no morphing.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution

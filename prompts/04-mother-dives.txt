@@ -1,0 +1,10 @@
+Scene 04 — The mother dives
+Image: images/04-mother-dives.png
+Settings: vertical 9:16; 6–8 seconds; 24 or 30 fps; one continuous shot.
+Character reference: images/00-character-reference.png
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 5–6-second single continuous underwater cinematic 3D animated shot, vertical 9:16. Preserve the exact golden-buff mother hen and yellow hero chick from the image. The mother dives strongly downward through the glowing ice opening, wings stroking through the water and golden feathers streaming behind her. Bubbles rush upward. The yellow chick below looks up with frightened hope as its mother approaches. The camera follows the mother in a smooth underwater pursuit, keeping both birds visible. Freshwater weeds sway near the lake bed. End just as the mother reaches the chick, before removing any weeds. No fish, no coral, no extra animals, no injuries, no text, and no change to either character's markings.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, accessories, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution
