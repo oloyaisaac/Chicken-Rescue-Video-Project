@@ -84,9 +84,11 @@ Do not ask the user for music, voiceover, or sound effects.
 
 ## Drive folder map
 
-- `flow/clip-1` … `flow/clip-5` — **one folder per clip, each with one image and one prompt.**
-- `flow/clip-6-optional` — epilogue, only if credits remain.
-- `archive/` — superseded scene images and continuity frames (keep, do not generate from).
+- Folders `1`, `2`, `3`, `4`, `5` — **one folder per clip. Each holds exactly two files: the start-frame PNG and `PROMPT.txt`.** This is the whole workflow.
+- Folder `6-OPTIONAL` — the epilogue. Costs 10 more credits; the story is complete without it.
+- `HOW-TO-USE-THESE-FOLDERS.md` — one page, the only instructions needed.
+- `storyboard.html` — same five folders as a web page, with copy buttons.
+- `archive/` (in the repository) — superseded images and prompts, kept but not used.
 - `generated-clips/` — the user places the 5 Flow clips here, as `1.mp4` … `5.mp4`.
   - https://drive.google.com/drive/folders/1_07gjISjpug2wDEOSIbFvlr1pqR7mXx1
 - `final-video/` — finished MP4 and exports.
