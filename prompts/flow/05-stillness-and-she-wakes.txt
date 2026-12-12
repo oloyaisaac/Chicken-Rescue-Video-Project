@@ -1,0 +1,25 @@
+Google Flow — Clip 5 — Stillness, and she wakes
+First frame image: images/08-mother-motionless.png
+Duration: 10 seconds | Credits: 10 | Format: vertical 9:16, continuous shot
+
+CHARACTER LOCK (keep identical across all clips)
+Mother: golden-buff hen, deep-red comb and wattles, cream throat, dark chestnut tail, amber eyes, small white teardrop feather markings beneath her eyes.
+Hero chick: sunny-yellow down, exactly three chestnut-brown crown feathers, one round chestnut-brown patch around its LEFT eye only.
+Siblings: exactly one pale cream chick, one soft light-gray chick. Always exactly three chicks in total.
+No clothing, no accessories. Same seed and same character reference in every clip.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution, time-lapse, fast-forward
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16.
+
+BEAT A (0-4s) — a frightening stillness. The golden-buff mother floats motionless on her side in the small ice opening, eyes closed, feathers wet and flattened, no visible injury. The yellow hero chick, the pale cream chick, and the light-gray chick gather fearfully at the edge. The yellow chick steps forward, peeps, and gently nudges its mother's beak. Small ripples. Cold mist drifts over the ice. The camera pushes slowly toward her face.
+
+BEAT B (4-10s) — she wakes. Her eyelid twitches, then her amber eye opens. Her head lifts. The yellow chick presses its beak to hers. The mother blinks, paddles weakly to the edge, and hauls herself onto the ice with visible effort, then lowers herself and tucks all three chicks under her wings.
+
+Her revival must be visible: twitch, then eye opening, then strength returning. No extra chicks, no graphic death, no blood, no text, no morphing.
+
+NOTES
+**First frame:** `images/08-mother-motionless.png`
+**Covers:** old scenes 8 + 9

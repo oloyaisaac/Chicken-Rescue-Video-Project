@@ -22,10 +22,25 @@ An emotional, family-friendly animated short about a mother hen who rescues her 
 | Motion prompt for every scene | ✅ Done |
 | Storyboard, prompt pack, portable ZIP | ✅ Done |
 | GitHub repository connected | ✅ Done — this repo |
+| 5-clip Flow edit plan (with logic fixes) | ✅ Done — [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md) |
 | **Image-to-video clips generated** | ❌ **Not started** |
 | **Final video assembled** | ❌ **Not started** |
 
-**Next action:** generate `01.mp4` … `10.mp4` with an external image-to-video generator and upload them to Drive `generated-clips/`. No clips or final video exist yet.
+**Next action:** generate **5 clips × 10 seconds** in Google Flow using [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md), then upload them to Drive `generated-clips/`. No clips or final video exist yet.
+
+### Generation budget and clip plan
+
+The generator is **Google Flow**: 10-second clips at **10 credits each**, with **50 credits**. That is **exactly 5 clips with zero retries**, so the original 10-scene plan was consolidated into 5 clips carrying two story beats each.
+
+| Clip | Beats | First frame |
+| --- | --- | --- |
+| 1 | Calm walk → ice cracks **on screen** → chick falls through | `images/01-walking-on-ice.png` |
+| 2 | Chick sinks → mother dives after it | `images/03-chick-sinks.png` |
+| 3 | Mother almost reaches it → **weeds coil around the legs on screen** | `images/clip3-firstframe-dive-to-tangle.png` |
+| 4 | Mother frees the chick → final push, she is spent | `images/06-mother-frees-chick.png` |
+| 5 | Stillness at the surface → she wakes | `images/08-mother-motionless.png` |
+
+Two logic gaps were fixed in the process: the old cut broke the ice and tangled the legs **between** scenes, so the audience never saw either cause. Both now happen inside a clip. Details in [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md).
 
 ## Repository layout
 
@@ -48,6 +63,8 @@ final-video/            finished MP4 and exports (git-ignored)
 
 | # | Scene | # | Scene |
 | --- | --- | --- | --- |
+> These are the original 10 scenes. The shipping cut is 5 clips — see the clip plan above.
+
 | 01 | Walking on the ice | 06 | The mother frees her chick |
 | 02 | The ice breaks | 07 | One final push |
 | 03 | The chick sinks | 08 | A frightening stillness |
@@ -77,7 +94,7 @@ Use [`images/00-character-reference.png`](images/00-character-reference.png) as 
 | Frame rate | 24 or 30 fps |
 | Shot type | One continuous shot per scene |
 | Asset hygiene | Clean clips — no captions, logos, music, or transitions |
-| Naming | `01.mp4` … `10.mp4` → Drive `generated-clips/` |
+| Naming | Flow clips `1.mp4` … `5.mp4` → Drive `generated-clips/` |
 
 ## Free editing stack
 

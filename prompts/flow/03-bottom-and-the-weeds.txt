@@ -1,0 +1,26 @@
+Google Flow — Clip 3 — Reaching the bottom, and the weeds take hold
+First frame image: images/clip3-firstframe-dive-to-tangle.png
+Duration: 10 seconds | Credits: 10 | Format: vertical 9:16, continuous shot
+
+CHARACTER LOCK (keep identical across all clips)
+Mother: golden-buff hen, deep-red comb and wattles, cream throat, dark chestnut tail, amber eyes, small white teardrop feather markings beneath her eyes.
+Hero chick: sunny-yellow down, exactly three chestnut-brown crown feathers, one round chestnut-brown patch around its LEFT eye only.
+Siblings: exactly one pale cream chick, one soft light-gray chick. Always exactly three chicks in total.
+No clothing, no accessories. Same seed and same character reference in every clip.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution, time-lapse, fast-forward
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+
+BEAT A (0-4s) — she nearly gets there. The golden-buff mother hen drives down through the water toward the yellow hero chick, wings sweeping, bubbles and loose feathers trailing above her. The chick reaches up toward her. They almost touch.
+
+BEAT B (4-10s) — the weeds take hold, and we SEE it happen. The chick's downward drift carries its feet into the long green freshwater weeds at the lake floor. The strands do not snap or tear; they curl slowly around its ankles and lower legs and draw snug, one coil after another, like soft rope. The chick tugs, panics, paddles — the weeds hold. The mother recoils, beats her wings to stop her dive, hovers just above, then seizes one weed strand in her beak and pulls hard, twice. The strand stretches but does not give.
+
+The tangle must occur on camera through the coils closing, not appear from nowhere. End with the chick still held and the mother still pulling. No blood, no wounds, no graphic distress, no fish, no coral, no text, no morphing.
+
+NOTES
+**First frame:** `images/clip3-firstframe-dive-to-tangle.png`
+**Covers:** old scenes 4 + 5
+**This is the clip that fixes the tangle logic.**
