@@ -117,8 +117,7 @@ The earlier sandbox used Python 3.11 and a virtual environment, but the virtual 
 ## Instructions for the next editing agent
 
 1. Read this file and `GITHUB-HANDOFF.md` before starting.
-2. Inspect `generated-clips/` for `01.mp4` through `10.mp4`. This folder was empty and unverified as of 2026-12-12.
-
+2. Inspect `generated-clips/` for `01.mp4` through `10.mp4`. This folder was empty as of 2026-12-12.
 3. If clips are absent, tell the user that they still need to generate and upload them; do not claim that video generation has already happened.
 4. If clips are present, download them into a fresh workspace directory and inspect them with `ffprobe` and visual sampling.
 5. Check scene order, duration, dimensions, frame rate, audio streams, character consistency, and obvious generation artifacts.
