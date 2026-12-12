@@ -1,0 +1,25 @@
+Google Flow — Clip 4 — Freed, one last push
+First frame image: images/06-mother-frees-chick.png
+Duration: 10 seconds | Credits: 10 | Format: vertical 9:16, continuous shot
+
+CHARACTER LOCK (keep identical across all clips)
+Mother: golden-buff hen, deep-red comb and wattles, cream throat, dark chestnut tail, amber eyes, small white teardrop feather markings beneath her eyes.
+Hero chick: sunny-yellow down, exactly three chestnut-brown crown feathers, one round chestnut-brown patch around its LEFT eye only.
+Siblings: exactly one pale cream chick, one soft light-gray chick. Always exactly three chicks in total.
+No clothing, no accessories. Same seed and same character reference in every clip.
+
+NEGATIVE PROMPT
+extra chicks, missing chicks, changed feather colors, two brown eye patches, eye patch switching sides, extra wings, extra legs, deformed beak, human hands, clothing, fish, ocean coral, blood, wounds, graphic death, text, captions, logos, watermark, flickering, morphing faces, changing character size, abrupt camera cuts, low resolution, time-lapse, fast-forward
+
+VIDEO PROMPT
+Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+
+BEAT A (0-4s) — freed. The mother, golden-buff with white teardrop cheek markings, clamps the last green strand in her beak and pulls it away. The weed uncoils from the chick's legs and curls harmlessly off into the current. The chick kicks its freed legs and rises slightly. Make the release visible: the coil opening, the legs coming loose.
+
+BEAT B (4-10s) — the final push. The mother slides beneath her chick, cups it with her head and wings, and drives upward. The chick rockets toward the bright ice opening through a burst of bubbles, looking back down with gratitude and fear. The mother's wings falter, her eyelids droop, her body slows — and then only buoyancy carries her upward, drifting limp toward the surface. The camera follows the chick up, then returns and holds on the exhausted mother, eyes closed, rising slowly.
+
+She is exhausted, not injured. No graphic imagery. No extra animals, no text, no morphing.
+
+NOTES
+**First frame:** `images/06-mother-frees-chick.png`
+**Covers:** old scenes 6 + 7

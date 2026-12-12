@@ -1,5 +1,18 @@
 # The Hen and the Frozen Lake
 
+> ## ⚠️ Superseded — read `prompts/FLOW-5-CLIP-EDIT.md` instead
+>
+> This 10-scene pack assumed 10 short clips. The actual generator budget is **50 credits at 10 credits per 10-second clip = 5 clips, no retries**, so the 10-scene cut cannot be produced.
+>
+> It also contained **two missing causes** the audience would notice:
+>
+> - The ice breaks with no visible cause — scene 1 ended "the ice must not crack yet", scene 2 opened on a hole already there.
+> - The legs tangle with no visible cause — scene 3 had weeds "far below", scene 5 opened with weeds already wrapped around the legs.
+>
+> **Use [`prompts/FLOW-5-CLIP-EDIT.md`](prompts/FLOW-5-CLIP-EDIT.md)** — 5 × 10-second clips, two beats each, with the crack and the tangle both shown on screen. The per-clip files are in `prompts/flow/`.
+>
+> This file is kept for reference: the character lock, negative prompt, and much of the descriptive language still carry over.
+
 ## How to use this prompt pack
 
 - Generate one clip per scene, using the matching PNG as the first-frame or image reference.
