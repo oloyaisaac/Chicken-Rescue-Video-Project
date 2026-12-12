@@ -4,9 +4,13 @@
 
 - The canonical project archive is in Google Drive:
   https://drive.google.com/drive/folders/1hIA8lvgrEz4TrWAUu84awVu1Hlb1CnUe
-- No GitHub repository URL has been supplied yet.
-- No GitHub repository has been created or modified by the agent.
-- GitHub connector status in the earlier Arena session: unsupported. A future session may use Git or the GitHub CLI if installed and authenticated.
+- The GitHub repository is connected and populated (2026-12-12):
+  https://github.com/oloyaisaac/Chicken-Rescue-Video-Project
+- The recommended structure below is now in place on `main` via pull request #1.
+- `images/` and `prompts/` are tracked in Git; MP4/MOV media under
+  `generated-clips/` and `final-video/` remains git-ignored and lives in Drive.
+- `generated-clips/` and `final-video/` were both still **empty** at import time,
+  so no clips and no final video exist yet.
 - No credentials, tokens, or secrets are included in this archive.
 
 ## Recommended repository contents
@@ -51,16 +55,32 @@ Keep generated video clips and final MP4 exports in Google Drive by default. Lar
 
 ## Instructions for the future agent
 
-1. Ask the user for the GitHub repository URL if it has not been provided.
-2. Read `START-HERE.md` in the Drive folder and verify the current project status.
+Steps 1–7 and 10 are already done for the initial import; keep them for any future
+re-sync, and resume at step 8.
+
+1. ~~Ask the user for the GitHub repository URL.~~ Done: repository is connected.
+2. Read `START-HERE.md` in the repository and verify the current project status.
 3. Check available Git/GitHub authentication before attempting any remote write.
-4. Clone the user's repository into a fresh workspace directory. Do not initialize a second repository inside an existing clone.
-5. Download the Drive archive or individual project files into a separate staging directory.
-6. Copy the recommended files into the clone while preserving the structure above. Do not overwrite repository-specific files blindly; inspect them first and merge documentation where appropriate.
-7. If the repository already contains code or a README, preserve that work and reconcile it with this project.
+4. Work in the existing clone. Do not initialize a second repository inside it.
+5. Download any new Drive files into a separate staging directory.
+6. Copy files into the clone while preserving the structure above. Do not overwrite repository files blindly; inspect them first and merge where appropriate.
+7. If the repository already contains a README or code, preserve that work and reconcile it with this project.
 8. Add an editing script only when the generated clips are available or the user asks for a template.
 9. Show the user the proposed changes and follow their instructions regarding commit and push. Do not push without authorization and working authentication.
-10. Keep the Drive folder as the media handoff location and record the repository URL in project documentation after the user supplies it.
+10. Keep the Drive folder as the media handoff location and keep the repository URL recorded in project documentation.
+
+## Import log — 2026-12-12
+
+- Imported `START-HERE.md`, `GITHUB-HANDOFF.md`, `scene-prompts.md`, `storyboard.html`,
+  `requirements.txt`, `setup_video_tools.sh`, `.gitignore`, all 11 images, and all 10 prompts.
+- Verified all 11 PNGs are exactly `1080 × 1920` and that the character lock holds
+  (mother, three chicks, single left-eye patch on the hero chick).
+- Stripped Cloudflare Rocket Loader artifacts from `storyboard.html` so the copy-prompt
+  buttons work offline. A later download through the same proxy may re-add them.
+- Replaced the single-line `README.md` stub with merged project documentation.
+- Added README placeholders under `generated-clips/`, `final-video/`, and `editing/`
+  so the structure survives in Git.
+- Confirmed both `generated-clips/` and `final-video/` were empty in Drive.
 
 ## Ready-to-copy prompt for a future session
 
