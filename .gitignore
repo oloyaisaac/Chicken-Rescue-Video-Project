@@ -19,3 +19,10 @@ Thumbs.db
 
 # Downloaded inspection copies (source of truth stays in Drive)
 google_drive/
+
+# Build intermediates and rendered output (delivered via Drive)
+build/
+final-video/*.mp4
+final-video/*.wav
+final-video/*.jpg
+audio/*.wav
