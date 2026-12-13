@@ -1,5 +1,27 @@
-Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16.
+CLIP 6 — OPTIONAL SPARE  (only shoot this if one of 1–5 fails)
 
-The golden-buff mother hen, slightly damp, leads exactly three chicks — yellow with three chestnut crown feathers and one left-eye patch, pale cream, light gray — away from the broken ice toward the snowy shoreline. The yellow chick walks proudly beside her, the other two close behind. Gentle golden sunrise through the trees, snow sparkles, footprints trail behind them on the ice. The camera tracks from behind and rises slightly for a hopeful final view.
+CHARACTER LOCK: paste flow/CHARACTER-LOCK.txt above this text.
 
-No new animals, no text, no morphing.
+Use this as a swap-in for whichever clip fails, not as a sixth beat. Pick the
+function below that matches the clip you are replacing.
+
+IF REPLACING CLIP 2 (the dive):
+  MEDIUM, FROM THE SIDE, just under the surface. The mother breaks through the
+  hole and the light falls across her whole body — golden breast, golden neck,
+  chestnut wingtips. She swims down with short driving kicks of her legs and
+  paddling wings, body horizontal, feathers dragging. She passes the camera and
+  we follow her down toward the small yellow chick waiting below. Hold with them
+  a body's width apart.
+
+IF REPLACING CLIP 3 (the tangle):
+  WIDE, ON THE LAKE BED. Bare pale stones, silt, nothing growing. The mother has
+  the chick's wing in her beak and is straining upward. A bleached drowned branch
+  pins the wingtip. She drops back and works at the branch with her whole body.
+
+IF REPLACING CLIP 5 (the family):
+  WIDE, ON THE ICE. Four birds only: the golden mother, the yellow chick with
+  three crown spikes and a left eye patch, a cream chick, a grey chick. They
+  gather at the edge of the hole and then walk away from camera together across
+  the white ice into a gold morning.
+
+No coral, no fish, no plants, no extra animals, no text.

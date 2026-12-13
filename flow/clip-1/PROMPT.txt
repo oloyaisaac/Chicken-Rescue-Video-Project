@@ -1,7 +1,39 @@
-Use the supplied image as the first frame. Create a 10-second single continuous cinematic 3D animated shot, vertical 9:16, realistic weight and physics.
+CLIP 1 — THE WALK AND THE BREAK  (0.0–10.0 s)
 
-The golden-buff mother hen leads exactly three chicks across the frozen lake: the sunny-yellow hero chick with three chestnut crown feathers and one patch around its left eye, the pale cream chick, the light-gray chick. Their feet lift and plant with real weight on the snow-dusted ice. A light breeze moves their down. The camera tracks smoothly sideways at chick eye level. The yellow chick gives one small playful hop.
+CHARACTER LOCK: paste flow/CHARACTER-LOCK.txt above this text. The mother is
+golden-buff and fully lit for every frame, including when we see her from below.
 
-On the hop's landing the thin ice under the yellow chick flexes, then hairline white cracks race outward from under its feet with a sharp creak. The chicks freeze. A second creak, then the ice collapses under the yellow chick's feet and it drops feet-first through a small jagged hole with a splash, ice shards flying. The mother lunges forward and stops hard at the edge, wings half-raised, looking down. The cream and gray chicks scramble backwards and huddle. The camera pushes in and tilts down to the dark water in the hole.
+---
 
-Cracks must be visible BEFORE the break, and the break must happen on screen. End on the mother's face peering into the hole. No blood, no injury, no extra animals, no text, no morphing.
+WIDE, LOW ANGLE, camera at the level of the chicks' bellies.
+
+A frozen lake at first light. Blue-white ice stretches away into pale mist and
+a line of snow-laden pines. The ice is scratched and milky where it has frozen
+in layers.
+
+The golden-buff mother hen walks toward camera from the far distance. Her three
+chicks follow in a ragged line: the sunny-yellow hero chick with three chestnut
+crown spikes first, then the cream chick, then the grey chick. Their breath makes
+small puffs.
+
+Camera TRACKS WITH THEM at ground level, gliding backwards as they advance.
+
+The lead chick stops. Its head snaps down. Under its feet a hairline crack
+appears and runs away from the camera. The crack branches. The chick looks up at
+its mother.
+
+CUT TO CLOSE ON THE ICE from just above the surface: the fracture line opens into
+a dark seam, and the chick's foot slides.
+
+CUT TO A TIGHT SIDE ANGLE at chick height: the ice gives way in a single bright
+fracture, and the hero chick drops through, wings flailing out, splinters of ice
+and a spray of water going up as it goes down.
+
+CUT TO MEDIUM, FROM BESIDE THE HEN: her head whips around. Her body turns. She
+runs at the hole.
+
+HOLD on the open black water of the hole ringed with broken white ice, the
+mother's golden shape stopping at its edge and looking down.
+
+No text, no captions, no extra animals, no other people. Change camera angle at
+each paragraph break; do not hold one framing for the whole shot.

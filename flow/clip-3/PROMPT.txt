@@ -1,7 +1,36 @@
-Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+CLIP 3 — TANGLED  (20.0–30.0 s)
 
-The golden-buff mother hen drives down through the water toward the yellow hero chick, wings sweeping, bubbles and loose feathers trailing above her. The chick reaches up toward her. They almost touch.
+CHARACTER LOCK: paste flow/CHARACTER-LOCK.txt above this text. Golden mother,
+fully lit, swimming not flying.
 
-The chick's downward drift carries its feet into the long green freshwater weeds at the lake floor. The strands do not snap or tear; they curl slowly around its ankles and lower legs and draw snug, one coil after another, like soft rope. The chick tugs, panics, paddles — the weeds hold. The mother recoils, beats her wings to stop her dive, hovers just above, then seizes one weed strand in her beak and pulls hard, twice. The strand stretches but does not give.
+---
 
-The tangle must occur on camera through the coils closing, not appear from nowhere. End with the chick still held and the mother still pulling. No blood, no wounds, no graphic distress, no fish, no coral, no text, no morphing.
+MACRO, VERY CLOSE on the chick's face in the water: down plastered to its head,
+one eye rolling, breath escaping as a big wobbling bubble that breaks free and
+rises.
+
+PULL BACK to reveal the lake bed: smooth pale stones under a thin dusting of
+silt, and nothing growing on it. No plants.
+
+The mother's golden head comes down into frame from above, beak slightly open,
+eyes wide. She reaches for the chick and her beak closes on one of its wings.
+
+CUT TO WIDE, FROM BESIDE THEM: she turns to swim up, dragging the chick with
+her. The chick is too heavy. She strains, wings beating, legs kicking hard,
+silt lifting off the bed in a slow cloud around her.
+
+The chick jolts to a stop. Something at the bottom has caught it.
+
+CLOSE, LOW, from the lake bed looking up: a thin pale length of old drowned
+branch, smooth and bleached, has pinned the chick's wingtip to the silt. It is
+debris, not a plant. The chick pulls; the branch does not move.
+
+The mother lets go and drops back down. She plants her feet on the bed and uses
+her whole body to worry at the branch, neck sawing, wings spread for leverage,
+silt swirling up around them both.
+
+HOLD: she is spent and still hanging there, both of them half-buried in drifting
+silt, the light far above them.
+
+No coral, no fish, no weeds, no kelp, no plants. Only bare stones and one pale
+bleached branch. No extra animals, no blood.

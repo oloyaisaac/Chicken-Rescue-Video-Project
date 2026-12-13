@@ -1,7 +1,34 @@
-Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+CLIP 4 — THE FREEING AND THE PUSH  (30.0–40.0 s)
 
-The mother, golden-buff with white teardrop cheek markings, clamps the last green strand in her beak and pulls it away. The weed uncoils from the chick's legs and curls harmlessly off into the current. The chick kicks its freed legs and rises slightly. Make the release visible: the coil opening, the legs coming loose.
+CHARACTER LOCK: paste flow/CHARACTER-LOCK.txt above this text. Golden mother,
+fully lit, swimming not flying.
 
-The mother slides beneath her chick, cups it with her head and wings, and drives upward. The chick rockets toward the bright ice opening through a burst of bubbles, looking back down with gratitude and fear. The mother's wings falter, her eyelids droop, her body slows — and then only buoyancy carries her upward, drifting limp toward the surface. The camera follows the chick up, then returns and holds on the exhausted mother, eyes closed, rising slowly.
+---
 
-She is exhausted, not injured. No graphic imagery. No extra animals, no text, no morphing.
+TIGHT ON THE BRANCH, from below. The mother's beak works at the point where it
+pins the chick's wingtip. Her neck muscles stand out. Her eye is right beside
+it, all amber iris and dark pupil.
+
+The branch shifts. Silt blooms upward in a slow dirty cloud.
+
+CUT TO THE CHICK, close: it twists, its wing comes free, and it kicks upward
+hard, trailing a ribbon of bubbles.
+
+WIDE, FROM BELOW: both birds rising toward the pale disc of the ice hole far
+above. The mother is behind and under the chick, wings wide, pushing it up with
+her body and with short driving beats of her wings. Her feet paddle hard.
+
+The chick reaches the hole first and breaks the surface. Bubbles explode
+outward. The mother rises after it.
+
+CUT TO ABOVE THE ICE, WIDE: the chick bursts up out of the black water onto the
+white ice and flops on its side, heaving, soaked down dark and spiky.
+
+The mother's head and shoulders come up through the hole behind it, streaming
+water. She hauls out and stands over the chick, wings half open, water sheeting
+off her ready feathers in the grey light.
+
+SLOW PUSH IN on the two of them on the ice, the chick shuddering, the mother
+bent over it.
+
+No coral, no fish, no plants. No extra animals, no blood, no people.
