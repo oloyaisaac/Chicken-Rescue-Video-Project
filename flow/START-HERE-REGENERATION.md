@@ -44,6 +44,34 @@ mistake is on the record rather than quietly deleted.
 6. **Camera angle changes are written into the prompt** at each paragraph break,
    so the model is told to cut angles rather than hold one framing.
 
+## How the start frames were made consistent
+
+Describing the hen in words produced **six different hens** across the five
+frames — the model invents a new bird every time. The fix was to stop
+describing her and instead **anchor every frame to the character sheet**:
+`archive/images/00-character-reference.png` is passed as an image input and the
+prompt opens with *"Use the supplied character reference sheet as the EXACT
+identity guide... Ignore the reference's plain grey studio background."* The
+scene is then described around her. All six frames (clips 1–6) were made this
+way and are all **768×1376**.
+
+Consistency is measured, not eyeballed — `editing/consistency_check.py`:
+
+```
+python editing/consistency_check.py archive/images/00-character-reference.png \
+  flow/clip-1/1-start-frame.png flow/clip-2/2-start-frame.png \
+  flow/clip-3/3-start-frame.png flow/clip-4/4-start-frame.png \
+  flow/clip-5/5-start-frame.png flow/clip-6-optional/6-start-frame.png
+```
+
+It isolates the mother (largest gold blob) and compares **chromaticity**, not
+brightness — she is legitimately brighter on the ice at dawn than underwater.
+Current result: max drift **2.01** across all six, and every frame shows a red
+comb (0.53%–1.94% of pixels). The old black-hen frame scores 0.017% red and
+**fails** — the red-comb gate is what stops the check mistaking the yellow
+chick for the hen. `editing/qc_character.py` separately rejects plants and
+silhouettes. Run both before uploading.
+
 ## How to run it
 
 For each clip 1–5:
