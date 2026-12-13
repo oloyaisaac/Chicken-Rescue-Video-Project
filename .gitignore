@@ -16,3 +16,6 @@ final-video/*.mov
 *.part
 .DS_Store
 Thumbs.db
+
+# Downloaded inspection copies (source of truth stays in Drive)
+google_drive/

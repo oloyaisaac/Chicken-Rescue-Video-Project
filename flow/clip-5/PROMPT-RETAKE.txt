@@ -1,0 +1,61 @@
+Chicken Rescue — CLIP 5 RETAKE
+====================
+
+BEFORE YOU GENERATE — check in the Flow interface, not in this text:
+  • Project aspect ratio: PORTRAIT 9:16
+  • Duration: 10 seconds
+  • Start frame: 5-start-frame-b.png     <-- NOTE: a new start frame, see below
+  • The preview box in the UI must look TALL.
+
+WHY THIS CLIP IS BEING RESHOT
+  This is the "all the chickens are floating" problem, and it was a fair catch.
+
+  What went wrong: the hen was rendered sitting half in a hole barely wider than herself, like a
+  duck in a puddle. Her feet floated up out of the water and rested on top of it. The ice around
+  her was flat, glassy and unbroken, so it read as a mirror floor rather than a body of water.
+  Result: four birds apparently levitating on a reflective surface.
+
+  Fixes baked into the prompt below:
+   1. The hole is now MUCH WIDER than she is — open water she can actually float in.
+   2. Her body is described as sitting IN the water with the surface cutting across her, not on it.
+   3. Broken, standing ice edges and slush around the rim — not a flat glass sheet.
+   4. Explicit: feet stay UNDER the surface, water cuts a line across her body.
+   5. Deliberate stillness is stated, so the model does not animate drift.
+
+  A new start frame has been generated for this: 5-start-frame-b.png — wider hole, hen awash,
+  surface line crossing her body.
+
+
+PROMPT
+------
+
+A hen floats on her side in open water in the middle of a frozen lake, eyes closed.
+
+WIDE, SLIGHTLY HIGH, looking down at the water. The hole in the ice is wide — several times her
+length — with jagged white broken edges and slush crowding the rim. Her body sits IN that water:
+the surface cuts a dark line across her flank, her shoulder and the back of her neck break through
+above it, and the far side of her body disappears under it. Her feet are not visible. They are
+under the surface where they belong.
+
+She does not drift. Her feathers fan out flat and wet and she stays exactly where she is.
+
+The three chicks come into frame along the ice and stop at the rim, well back from the edge. The
+yellow one creeps closer, a step at a time, and stretches its neck out over the water. It peeps.
+Her beak does not move.
+
+SLOW PUSH IN on her face, low to the waterline. Her head lies on the surface film, one eye shut.
+Mist crawls across the water between us and her.
+
+The eyelid twitches once. Then it drags open, amber and unfocused. Her head comes up off the
+water with effort, neck wobbling, beak opening. A breath. Her wet feathers stick up along her
+spine.
+
+The yellow chick shoves its face against her beak. The other two crowd in.
+
+CLOSE, LOW. She turns in the water and reaches the ice with her breast, drags one wing up onto
+the rim, hauls herself out with her neck straining. Water sheets off her. She gets her feet under
+her on the ice and stands, unsteady.
+
+She sinks down, opens both wings and the three chicks push underneath.
+
+No extra chicks, no graphic death, no blood, no coral, no extra birds.

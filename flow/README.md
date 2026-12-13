@@ -54,3 +54,23 @@ Not in the prompt files — that would make them longer and no better. Paste the
 ## Audio
 
 You supply no audio. Clips can be silent. I build the entire score, ambience, and effects afterwards — see [`audio/README.md`](../audio/README.md).
+
+---
+
+## ⚠ Retakes required (2026-12-13)
+
+Clips 1–5 were generated and inspected. **Three need re-shooting.** See
+[`../generated-clips/INSPECTION.md`](../generated-clips/INSPECTION.md) for the full report.
+
+| Folder | Status | What to use |
+| --- | --- | --- |
+| `clip-1` | **RESHOOT** — came back 864×480 landscape | `PROMPT-RETAKE.txt` + `1-start-frame.png` |
+| `clip-2` | **RESHOOT** — landscape, mother's face deforms | `PROMPT-RETAKE.txt` + `2-start-frame.png` |
+| `clip-3` | Keep for now — correct framing, low res, coral by the roots | `PROMPT.txt` |
+| `clip-4` | Keep for now — correct framing, low res, floating feathers sink | `PROMPT.txt` |
+| `clip-5` | **RESHOOT** — the "floating chickens" clip | `PROMPT-RETAKE.txt` + **`5-start-frame-b.png`** |
+
+**The root cause of clips 1 and 2:** aspect ratio is a Flow *project setting*, not a prompt word.
+Set the project to portrait 9:16 and confirm the preview box looks tall before generating.
+
+Read [`PROMPT-CRAFT.md`](PROMPT-CRAFT.md) before editing any prompt.
