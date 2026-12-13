@@ -1,0 +1,30 @@
+CHARACTER LOCK — paste this block at the top of every prompt
+============================================================
+
+CHARACTERS (must match exactly in every shot):
+
+MOTHER — an adult hen with warm golden-buff plumage, every feather lit and
+fully visible. Honey-gold body, slightly paler gold on her breast and neck,
+chestnut-brown wingtips and tail. Bright red comb with four even points,
+matching red wattles under the beak. Amber-orange eyes, dark pupils, a thin
+cream ring around each eye. Pale horn-coloured beak, slightly hooked, closed.
+Pinkish-grey scaly legs with three forward toes and one back toe.
+
+HERO CHICK — small chick, sunny-yellow down, round body. EXACTLY THREE
+chestnut-brown spikes of down on its crown. One distinct pale patch around its
+LEFT eye only. Dark round eyes, small orange beak, orange legs.
+
+CREAM CHICK — small chick, pale cream off-white down, slightly taller than the
+hero chick, no crown spikes, no eye patch. Dark eyes, small orange beak.
+
+GREY CHICK — small chick, soft dove-grey down with a paler grey face, no crown
+spikes, no eye patch. Dark eyes, small orange beak.
+
+HARD RULES
+- The mother is ALWAYS golden-buff and ALWAYS fully lit. Never backlit, never a
+  silhouette, never in shadow, never dark, never black, never brown-black.
+- Exactly FOUR birds total: one mother and three chicks. No other animals.
+- Underwater she SWIMS: legs kicking, wings paddling, body horizontal. She does
+  NOT fly, does not hover, does not glide. Feathers move like wet cloth.
+- No fish. No coral. No sea plants. No kelp. Only the bare pale ice-lake bed.
+- No text, no captions, no watermarks, no morphing, no extra limbs.

@@ -1,7 +1,33 @@
-Use the supplied image as the first frame. Create a 10-second single continuous underwater cinematic 3D animated shot, vertical 9:16.
+CLIP 2 — THE DIVE  (10.0–20.0 s)
 
-The sunny-yellow hero chick, exactly three chestnut crown feathers and one patch around its left eye, tumbles downward through the glowing ice hole, tiny wings paddling weakly, a rising trail of bubbles above it, eyes turned up toward the bright opening. Shafts of morning light slant through the ice. The camera sinks with the chick.
+CHARACTER LOCK: paste flow/CHARACTER-LOCK.txt above this text. She must be
+GOLDEN through the water, not a silhouette. This will be checked frame by frame.
 
-The mother's silhouette bursts through the opening at the top of frame, bubbles blasting outward. The golden-buff hen dives strongly downward, wings stroking, golden feathers streaming back, eyes locked on her chick below. She cuts past the camera. The chick looks up with frightened hope. The camera keeps both birds in frame as the mother closes the distance.
+---
 
-End with the mother almost reaching the chick, not yet touching. No fish, no coral, no blood, no extra animals, no text, no morphing.
+MEDIUM SHOT FROM BELOW THE SURFACE looking up. The underside of the ice is a
+bright white ceiling with the broken hole burning in the middle of it, light
+pouring down.
+
+The yellow chick tumbles down through that shaft of light, wings out, legs
+kicking at nothing, bubbles peeling off its back and streaming up past the lens.
+
+CUT TO: the mother entering the water. Shoot her from the SIDE at the moment
+she breaks the surface, so the light from the hole falls across her whole body.
+Her golden breast and neck are clearly lit and clearly gold. Water sheets off
+her feathers. She plunges, and her wings sweep open.
+
+LOW ANGLE, FOLLOWING HER DOWN. She swims, not flies: her legs kick behind her
+in short strokes, her wings paddle, her body is horizontal and angled down.
+Wet feathers drag and fold with each stroke. Her neck is stretched forward, her
+eyes fixed on the chick below. Beak closed. Her comb and wattles trail in the
+water. Every feather is golden.
+
+TIGHT ON THE CHICK: it stops tumbling and turns to face her, wings up.
+
+TWO-SHOT, WIDE, from the lake bed looking up: the mother's golden body coming
+down out of the light, the small yellow chick rising a little toward her, a
+body's width apart, not touching.
+
+No coral, no fish, no plants of any kind on the bare pale lake bed. No blood, no
+extra birds. No silhouette, no backlight-only lighting.
