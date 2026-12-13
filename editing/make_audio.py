@@ -229,14 +229,23 @@ rms = np.sqrt(np.mean(mix ** 2))
 target_rms = 10 ** (-16 / 20)          # 0.158
 mix *= target_rms / (rms + 1e-12)
 
-# THEN soft-limit so the target is preserved and peaks stay legal
-peak = np.abs(mix).max()
-mix = mix / max(1.0, peak / 0.84)       # headroom: -1.5 dBFS
-mix = np.tanh(mix * 1.02) * 0.84
+# THEN limit. The old chain normalised loudness, limited, then restored
+# loudness -- which pushed the peaks straight back past the ceiling, and the
+# final np.clip(-0.95) hard-clipped 464 samples. Hard clipping distorts, and a
+# lossy codec adds a further +1 to +2 dB of true-peak overshoot on top, so the
+# film was clipping at +2.15 dBFS on playback.
+#
+# Now: iterate soft-limit -> renormalise until the peak converges, and finish
+# with a plain gain scale-down (never a clip) so the ceiling is guaranteed.
+CEILING = 10 ** (-3.0 / 20)             # -3 dBFS, leaves room for AAC overshoot
+for _ in range(8):
+    if np.abs(mix).max() <= CEILING:
+        break
+    mix = CEILING * np.tanh(mix / CEILING)      # soft knee, no hard edges
+    mix *= target_rms / (np.sqrt(np.mean(mix ** 2)) + 1e-12)
 
-rms2 = np.sqrt(np.mean(mix ** 2))
-mix *= target_rms / (rms2 + 1e-12)      # restore loudness after limiting
-mix = np.clip(mix, -0.95, 0.95)
+if np.abs(mix).max() > CEILING:                 # guarantee, by gain only
+    mix *= CEILING / np.abs(mix).max()
 
 # short fades to avoid clicks
 f = int(0.35 * SR)

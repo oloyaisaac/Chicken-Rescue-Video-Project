@@ -4,15 +4,15 @@ The finished film and its exports.
 
 | File | What it is |
 | --- | --- |
-| `chicken-rescue-final.mp4` | **The film (v2).** 1080×1920 vertical, 50.00s, H.264 + AAC, 51 MB |
+| `chicken-rescue-final.mp4` | **The film (v3).** 1080×1920 vertical, 50.00s, H.264 + AAC, 51 MB |
 | `poster.jpg` | Poster frame at 46.7s, from live motion |
 | `audio-bed.wav` | The isolated audio bed, 48 kHz stereo |
 
 Google Drive: <https://drive.google.com/drive/folders/1JRyXHv5MjOox4_EVIN-Wynam6WdFv_t6>
 
-In Drive the film is `chicken-rescue-final-v2.mp4` (`15EtxaT2wFd1mfuNmYjtWZgrncpYqK7Bs`).
-`chicken-rescue-final-v1-SUPERSEDED.mp4` is the earlier cut, kept for comparison.
-Nothing has been deleted.
+In Drive **use `chicken-rescue-final-v3.mp4`** (`1xFnLo48zypkOkExgCY7d3jRQvZIdwL2u`).
+The v1 and v2 files are renamed `-SUPERSEDED` and kept for comparison. Nothing has
+been deleted.
 
 ## How it was built
 
@@ -32,10 +32,15 @@ bash editing/build.sh             # QC gate -> normalise -> hard-cut concat -> m
 | Frame rate | 24 fps |
 | Video | H.264 High, yuv420p, faststart |
 | Audio | AAC 192 kb/s, 48 kHz stereo |
-| Loudness | mean −16.2 dB, peak 0.0 dB |
+| Loudness | −16.07 dBFS RMS, −0.89 dBFS true peak, zero clipped samples |
 
 `build.sh` asserts that both streams equal the 50 s target and exits non-zero if
 they do not, because a silent 0.96 s A/V mismatch is exactly what v1 shipped.
+
+`make_audio.py` limits *then* renormalises in a loop and finishes with a plain
+gain scale-down, never a clip. v1 and v2 hard-clipped 464 samples, and AAC added
+a further +2 dB of true-peak overshoot on playback (+2.15 dBFS, audible
+distortion) even though the source WAV measured a legal −0.45 dBFS.
 
 ## Structure
 
