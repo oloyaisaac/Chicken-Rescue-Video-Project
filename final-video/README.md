@@ -14,7 +14,7 @@ Google Drive: <https://drive.google.com/drive/folders/1JRyXHv5MjOox4_EVIN-Wynam6
 
 ```bash
 python3 editing/make_audio.py     # synthesises audio/bed.wav (no downloads, no licensing)
-bash editing/build.sh             # QC gate -> normalise -> dissolve -> mux
+bash editing/build.sh             # QC gate -> normalise -> hard-cut concat -> mux
 ```
 
 `build.sh` refuses to export if `editing/qc.py` reports a blocking failure.
@@ -24,7 +24,7 @@ bash editing/build.sh             # QC gate -> normalise -> dissolve -> mux
 | Property | Value |
 | --- | --- |
 | Resolution | 1080 × 1920, DAR 9:16 |
-| Duration | 50.00 s (5 clips, dissolves, 2.2s held tail) |
+| Duration | 50.00 s exactly, video and audio |
 | Frame rate | 24 fps |
 | Video | H.264 High, yuv420p, faststart |
 | Audio | AAC 192 kb/s, 48 kHz stereo, mean −16.2 dB |
@@ -32,29 +32,35 @@ bash editing/build.sh             # QC gate -> normalise -> dissolve -> mux
 
 ## Structure
 
+Hard cuts at 10, 20, 30 and 40 s. Deliberately no dissolves: the source clips
+each cut angles internally, so a cross-fade stacked two different framings on top
+of each other and produced ghosted double-exposures (two mothers at 28.5 s).
+
 | Time | Clip | Beat |
 | --- | --- | --- |
 | 0.0 – 10.0 | 01 | Walk, the ice cracks, the chick falls through |
-| 9.4 – 10.0 | — | dissolve |
-| 10.0 – 19.4 | 02 | The chick sinks, the mother dives |
-| 18.8 – 19.4 | — | dissolve |
-| 19.4 – 28.8 | 03 | She nearly reaches it, the weeds take hold |
-| 28.2 – 28.8 | — | dissolve |
-| 28.8 – 38.2 | 04 | Freed, the final push, she is spent |
-| 36.8 – 38.2 | — | long dissolve into quiet |
-| 38.2 – 50.0 | 05 | Stillness, she wakes, the family huddles |
+| 10.0 – 20.0 | 02 | The chick sinks, the mother dives |
+| 20.0 – 30.0 | 03 | She nearly reaches it, the weeds take hold |
+| 30.0 – 40.0 | 04 | Freed, the final push, she is spent |
+| 40.0 – 50.0 | 05 | Stillness, she wakes, the family huddles |
+
+Video fades to black 48.6 → 49.8 s; the closing chord fades out over the same
+window and lands on black.
 
 ## Known limitations — stated honestly
 
-1. **Clip 2: the mother hen changes colour.** She is golden-buff in clips 1, 3, 4
+1. **Clip 5 has the wrong cast at the end.** The brief's three chicks are yellow,
+   cream and grey. The closing shot shows two yellow chicks; the cream and grey
+   siblings are gone. Fixing this needs a new Flow clip, not an edit.
+2. **Clip 2: the mother hen changes colour.** She is golden-buff in clips 1, 3, 4
    and 5, but renders **near-black** while diving in clip 2. This is a character
    continuity break that the edit cannot fix.
-2. **Resolution.** Source clips are 360 × 640; the film upscales and sharpens to
+3. **Resolution.** Source clips are 360 × 640; the film upscales and sharpens to
    1080 × 1920. It will look soft on a large screen.
-3. **Clip 5 has the wrong chick count.** It shows **two yellow chicks and no cream
-   or grey sibling** — the grey chick is missing entirely. The brief requires
-   exactly three: yellow, cream, grey.
-4. **Clip 1 background.** The mother's reflection is present, the chicks' are not,
+4. **The rescue itself never lands on screen.** The mother's dive and the weeds
+   taking hold are both staged, but the moment she grips the chick is not shown;
+   the film cuts from reach to recovery.
+5. **Clip 1 background.** The mother's reflection is present, the chicks' are not,
    in the wide shot.
-5. **Synthesised score.** The music is generated procedurally with numpy. It is
+6. **Synthesised score.** The music is generated procedurally with numpy. It is
    honest and licence-free, but it is a bed, not an orchestral score.
