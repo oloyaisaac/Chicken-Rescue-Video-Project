@@ -4,11 +4,15 @@ The finished film and its exports.
 
 | File | What it is |
 | --- | --- |
-| `chicken-rescue-final.mp4` | **The film.** 1080×1920 vertical, 50.00s, H.264 + AAC, 48 MB |
-| `poster.jpg` | Poster frame from the closing image |
+| `chicken-rescue-final.mp4` | **The film (v2).** 1080×1920 vertical, 50.00s, H.264 + AAC, 51 MB |
+| `poster.jpg` | Poster frame at 46.7s, from live motion |
 | `audio-bed.wav` | The isolated audio bed, 48 kHz stereo |
 
 Google Drive: <https://drive.google.com/drive/folders/1JRyXHv5MjOox4_EVIN-Wynam6WdFv_t6>
+
+In Drive the film is `chicken-rescue-final-v2.mp4` (`15EtxaT2wFd1mfuNmYjtWZgrncpYqK7Bs`).
+`chicken-rescue-final-v1-SUPERSEDED.mp4` is the earlier cut, kept for comparison.
+Nothing has been deleted.
 
 ## How it was built
 
@@ -27,8 +31,11 @@ bash editing/build.sh             # QC gate -> normalise -> hard-cut concat -> m
 | Duration | 50.00 s exactly, video and audio |
 | Frame rate | 24 fps |
 | Video | H.264 High, yuv420p, faststart |
-| Audio | AAC 192 kb/s, 48 kHz stereo, mean −16.2 dB |
-| Loudness | ≈ −16 LUFS target, peak ≤ −0.5 dBTP |
+| Audio | AAC 192 kb/s, 48 kHz stereo |
+| Loudness | mean −16.2 dB, peak 0.0 dB |
+
+`build.sh` asserts that both streams equal the 50 s target and exits non-zero if
+they do not, because a silent 0.96 s A/V mismatch is exactly what v1 shipped.
 
 ## Structure
 
