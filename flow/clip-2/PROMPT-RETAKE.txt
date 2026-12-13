@@ -1,0 +1,42 @@
+Chicken Rescue — CLIP 2 RETAKE
+====================
+
+BEFORE YOU GENERATE — check in the Flow interface, not in this text:
+  • Project aspect ratio: PORTRAIT 9:16
+  • Duration: 10 seconds
+  • Start frame: 2-start-frame.png
+  • The preview box in the UI must look TALL.
+
+WHAT WAS WRONG LAST TIME
+  1. Landscape again, 864x480.
+  2. The mother's face distorted badly while diving — beak stretched, eyes bulging. That alone
+     makes the clip unusable.
+  3. A red coral growth appeared on a freshwater lake bed.
+
+
+PROMPT
+------
+
+The yellow chick sinks away from the light.
+
+POV FROM JUST BELOW THE SURFACE, looking up. The underside of the ice is a bright white ceiling
+with the hole burning in the middle of it. The chick tumbles down through that hole, wings out,
+legs kicking at nothing, too small against the mass of ice.
+
+It turns as it falls and its face comes past the camera, eyes wide, beak open. Bubbles peel off
+its back and stream UP past the lens. Loose down plucks free and drifts up too.
+
+The light above is blocked. The mother's body comes through the hole — her breast first, then her
+head, then her wings sweeping open as she enters the water. She is backlit and dark.
+
+LOW, TILTED UP AT HER from below and behind. She drives downward with three heavy wingbeats, and
+you can see the water fighting her, feathers dragging and folding with each stroke. Her neck is
+stretched forward, her eyes fixed on the chick below. Beak closed. Her wattles and comb trail
+backwards in the water.
+
+Her shadow passes over the chick. The chick stops tumbling and turns to face her, wings up.
+
+Hold on the two of them — her swimming down, the chick rising a little toward her — a body's width
+apart, not touching.
+
+No coral, no fish, no plants of any kind on the lake bed. No blood, no extra birds.

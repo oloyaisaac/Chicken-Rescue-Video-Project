@@ -1,0 +1,39 @@
+Chicken Rescue — CLIP 1 RETAKE
+====================
+
+BEFORE YOU GENERATE — check in the Flow interface, not in this text:
+  • Project aspect ratio: PORTRAIT 9:16
+  • Duration: 10 seconds
+  • Start frame: 1-start-frame.png
+  • The preview box in the UI must look TALL. If it looks WIDE, stop and change the setting.
+
+WHAT WAS WRONG LAST TIME
+  Came back 864x480 landscape. Flow took the framing from the project setting, not from the
+  prompt wording, so the words "vertical 9:16" did nothing. Also 8 seconds, not 10.
+
+
+PROMPT
+------
+
+A mother hen walks her three chicks across a frozen lake at first light.
+
+WIDE, ON THE ICE, camera low enough that the chicks fill the frame. The hen's feet lift and
+press down, one after another, each step throwing a small puff of frost. The chicks trot to keep
+up, three pairs of tiny feet, three shadows sliding over the ice. Snow dust trails off the ice
+surface and blows sideways in a light wind. Behind them the treeline is soft and pale. The
+camera skates sideways with them, keeping pace.
+
+The yellow chick hops — a short, clumsy, chick-sized jump, both feet leaving the ice.
+
+Its feet land, and the ice under them SAGS. A white fracture line shoots out ahead of its toes
+in one fast stroke. The sheet drops a centimetre, holds, then folds inward. The chick drops
+through, feet first, and is gone. A ring of ice chips and water bursts up out of the hole and
+falls back.
+
+CUT CLOSER. The hen's head snaps down. She lurches to the hole and stops dead at the lip, wings
+half-open, looking into black water. Her chest feathers lift and fall fast.
+
+OVERHEAD, looking straight down. The two small chicks back away from the hole in short panicked
+steps and freeze together. The hen's shadow covers the hole.
+
+End looking down at the black water. No blood, no injury, no coral, no extra birds.

@@ -4,22 +4,24 @@ Place the externally generated image-to-video clips here, named **`1.mp4`** thro
 
 This folder is **currently empty** — no clips have been generated yet.
 
-**The shipping plan is 5 clips × 10 seconds**, not 10 short scenes. The generator is Google Flow at 10 credits per 10-second clip, with 50 credits — 5 clips and no retries. Use the shooting script in [`prompts/FLOW-5-CLIP-EDIT.md`](../prompts/FLOW-5-CLIP-EDIT.md); per-clip files are in [`prompts/flow/`](../prompts/flow/).
+**The shipping plan is 5 clips × 10 seconds**, not 10 short scenes. The generator is Google Flow at 10 credits per 10-second clip, with 50 credits — 5 clips and no retries. Use the shooting script in [`prompts/FLOW-5-CLIP-EDIT.md`](../prompts/FLOW-5-CLIP-EDIT.md); each clip's image and prompt are together in [`flow/`](../flow/).
 
-| Clip | Beats | First frame |
-| --- | --- | --- |
-| 1 | Calm walk → ice cracks on screen → chick falls through | `images/01-walking-on-ice.png` |
-| 2 | Chick sinks → mother dives after it | `images/03-chick-sinks.png` |
-| 3 | Almost there → weeds coil around the legs on screen | `images/clip3-firstframe-dive-to-tangle.png` |
-| 4 | Freed → final push, she is spent | `images/06-mother-frees-chick.png` |
-| 5 | Stillness → she wakes | `images/08-mother-motionless.png` |
+Files here should be named `1.mp4` … `5.mp4`, matching the folders in [`flow/`](../flow/).
+
+| Folder | Beats |
+| --- | --- |
+| `flow/clip-1/` | Calm walk → ice cracks on screen → chick falls through |
+| `flow/clip-2/` | Chick sinks → mother dives after it |
+| `flow/clip-3/` | Almost there → weeds coil around the legs on screen |
+| `flow/clip-4/` | Freed → final push, she is spent |
+| `flow/clip-5/` | Stillness → she wakes |
 
 ## Rules
 
 - One continuous shot per scene, vertical 9:16, 1080 × 1920 preferred, 24 or 30 fps, ~6–8 seconds each.
 - Clean clips only: no captions, logos, music, or transitions. Those are added during the final edit.
-- Use `images/NN-*.png` as the first frame and, where supported, `images/00-character-reference.png` as the character reference. Reuse the same seed/consistency setting across scenes.
-- Match each clip to its prompt in [`prompts/flow/`](../prompts/flow/).
+- Use `flow/clip-N/N-start-frame.png` as the start frame and `flow/clip-N/PROMPT.txt` as the prompt. Reuse the same seed across all clips.
+- Each clip's image and prompt sit together in [`flow/clip-N/`](../flow/).
 - **You do not need to supply audio.** Flow clips can be silent; the agent builds the full score, ambience, and SFX (see [`audio/README.md`](../audio/README.md)).
 
 ## Before committing
